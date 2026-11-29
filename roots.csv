@@ -7,10 +7,10 @@ piti |
 pitu |
 pite |
 pito |
-pita |
+pita | 0
 piki |
 piku |
-pike |
+pike | решить
 piko |
 pika |
 pimi |
@@ -34,7 +34,7 @@ pise |
 piso |
 pisa |
 pihi |
-pihu |
+pihu | браслет
 pihe |
 piho |
 piha |
@@ -58,7 +58,7 @@ putu |
 pute |
 puto | капризный
 puta | степь
-puki | сорок
+puki |
 puku |
 puke | лестница
 puko | собака
@@ -70,7 +70,7 @@ pumo | платье
 puma | шашка
 puni |
 punu |
-pune |
+pune | урожай
 puno | процент
 puna |
 pufi | спасти
@@ -142,7 +142,7 @@ pewi | матрос
 pewu | труба
 pewe | стон
 pewo |
-pewa |
+pewa | треск
 peji | шум
 peju | пузырь
 peje | октябрь
@@ -215,7 +215,7 @@ pako |
 paka | ствол
 pami |
 pamu | горизонт
-pame |
+pame | идея
 pamo | оружие
 pama |
 pani |
@@ -250,7 +250,7 @@ pajo | покой
 paja | ящик
 tipi | маленький
 tipu |
-tipe |
+tipe | 1
 tipo | шелк
 tipa | ярость
 titi |
@@ -267,16 +267,16 @@ timi |
 timu | полка
 time |
 timo | жила
-tima | одиннадцать
+tima |
 tini | щетка
-tinu | двенадцать
+tinu |
 tine |
 tino |
 tina |
-tifi |
+tifi | скамейка
 tifu | большой
 tife | скала
-tifo | два
+tifo |
 tifa | помощь
 tisi | лопнуть
 tisu | отец
@@ -347,7 +347,7 @@ tuji |
 tuju |
 tuje | температура
 tujo | гибнуть
-tuja |
+tuja | крошечный
 tepi | фонд
 tepu |
 tepe |
@@ -402,7 +402,7 @@ topi |
 topu | ложь
 tope |
 topo | логика
-topa |
+topa | шкура
 toti | сверкать
 totu | любить
 tote | шрам
@@ -463,7 +463,7 @@ taku |
 take | пещера
 tako | минерал
 taka |
-tami | оба
+tami |
 tamu |
 tame | дом
 tamo | неделя
@@ -484,9 +484,9 @@ tase |
 taso | привязать
 tasa |
 tahi | озеро
-tahu |
+tahu | шаг
 tahe | посуда
-taho | миллиард
+taho |
 taha | веранда
 tawi | тяжелый
 tawu | подозрение
@@ -562,7 +562,7 @@ kuki |
 kuku | печь
 kuke | ноздря
 kuko | вор
-kuka |
+kuka | библиотека
 kumi | гордый
 kumu | гнездо
 kume | пышный
@@ -647,7 +647,7 @@ keji |
 keju | масло
 keje | грудь
 kejo | липкий
-keja |
+keja | разлука
 kopi | худой
 kopu | бархат
 kope | хлопнуть
@@ -667,7 +667,7 @@ komi | пустить
 komu | весло
 kome |
 komo |
-koma | семь
+koma |
 koni | тронуть
 konu | желтый
 kone | вес
@@ -692,7 +692,7 @@ kowi |
 kowu | схема
 kowe |
 kowo | трещина
-kowa | первый
+kowa |
 koji | струя
 koju | молоть
 koje | рев
@@ -717,7 +717,7 @@ kami |
 kamu | путь
 kame | век
 kamo | открытый
-kama |
+kama | подвиг
 kani | итог
 kanu | елка
 kane |
@@ -736,7 +736,7 @@ kasa | вдова
 kahi | сталь
 kahu |
 kahe |
-kaho |
+kaho | 2
 kaha | стиль
 kawi | тон
 kawu | кошелек
@@ -756,7 +756,7 @@ mipa | пора
 miti | воображение
 mitu |
 mite | мясо
-mito | десять
+mito |
 mita | бровь
 miki | дочь
 miku | пророк
@@ -772,7 +772,7 @@ mini | корзина
 minu |
 mine | чашка
 mino |
-mina |
+mina | рот
 mifi |
 mifu | зрение
 mife | центр
@@ -791,7 +791,7 @@ miha |
 miwi | сапог
 miwu | холм
 miwe |
-miwo |
+miwo | 3
 miwa | котел
 miji | туман
 miju | мыло
@@ -838,7 +838,7 @@ muhu | искра
 muhe |
 muho | лаборатория
 muha | кошка
-muwi |
+muwi | туфля
 muwu | щит
 muwe |
 muwo | ранг
@@ -913,7 +913,7 @@ moku | коллега
 moke |
 moko | цвет
 moka | лить
-momi |
+momi | прогноз
 momu |
 mome | фонтан
 momo | чайка
@@ -949,7 +949,7 @@ moje |
 mojo |
 moja |
 mapi | ладонь
-mapu | шесть
+mapu |
 mape | тонкий
 mapo | кулак
 mapa | пункт
@@ -982,7 +982,7 @@ masi | куча
 masu |
 mase |
 maso |
-masa |
+masa | мерзкий
 mahi |
 mahu | долина
 mahe | ложка
@@ -1003,7 +1003,7 @@ nipu |
 nipe | град
 nipo | принцип
 nipa | резать
-niti | четыре
+niti |
 nitu | парк
 nite | фронт
 nito | метод
@@ -1013,7 +1013,7 @@ niku | подражать
 nike | мусор
 niko |
 nika | ум
-nimi | ил
+nimi | закон
 nimu | удовольствие
 nime | тьма
 nimo | форма
@@ -1021,7 +1021,7 @@ nima | тигр
 nini | одобрить
 ninu |
 nine | подбородок
-nino | тысяча
+nino |
 nina | титул
 nifi |
 nifu | фиолетовый
@@ -1040,7 +1040,7 @@ niho |
 niha | драка
 niwi | контраст
 niwu |
-niwe | закон
+niwe |
 niwo | курить
 niwa |
 niji |
@@ -1050,10 +1050,10 @@ nijo |
 nija |
 nupi |
 nupu | праздник
-nupe |
+nupe | плевать
 nupo | огород
 nupa |
-nuti |
+nuti | 10
 nutu |
 nute |
 nuto | мука
@@ -1065,13 +1065,13 @@ nuko |
 nuka |
 numi |
 numu |
-nume | один
+nume |
 numo | против
 numa | интерес
 nuni | производство
 nunu |
 nune | страна
-nuno |
+nuno | 4
 nuna | бить
 nufi |
 nufu | лыжа
@@ -1107,7 +1107,7 @@ neti | конкретный
 netu | палка
 nete |
 neto | преграда
-neta |
+neta | работать
 neki | композиция
 neku | персонаж
 neke | элита
@@ -1167,7 +1167,7 @@ nomi | всплеск
 nomu |
 nome | клясться
 nomo | панорама
-noma |
+noma | сосуд
 noni |
 nonu | лебедь
 none |
@@ -1240,7 +1240,7 @@ naho |
 naha | строка
 nawi | мрамор
 nawu | гарантия
-nawe |
+nawe | мозг
 nawo | очко
 nawa | сыр
 naji |
@@ -1256,7 +1256,7 @@ fipa |
 fiti | цена
 fitu |
 fite |
-fito |
+fito | 5
 fita | беседа
 fiki | думать
 fiku | бежать
@@ -1311,7 +1311,7 @@ futa | фестиваль
 fuki |
 fuku | впечатление
 fuke | капитал
-fuko |
+fuko | декабрь
 fuka |
 fumi |
 fumu | терзать
@@ -1368,7 +1368,7 @@ femu | голод
 feme |
 femo | глядeть
 fema | тупик
-feni |
+feni | параллель
 fenu | зависеть
 fene | слово
 feno |
@@ -1447,9 +1447,9 @@ foji | шкала
 foju | стихи
 foje | племя
 fojo | бедный
-foja |
+foja | почта
 fapi | пояс
-fapu | восемь
+fapu |
 fape |
 fapo | глупый
 fapa |
@@ -1505,7 +1505,7 @@ sipo | рвать
 sipa | желудок
 siti |
 situ |
-site |
+site | 6
 sito | коричневый
 sita |
 siki |
@@ -1515,7 +1515,7 @@ siko | почерк
 sika | начать
 simi | абстрактный
 simu | ягода
-sime |
+sime | зенит
 simo |
 sima |
 sini |
@@ -1579,10 +1579,10 @@ sufe | ребро
 sufo | губа
 sufa | острый
 susi | забыть
-susu |
+susu | иллюзия
 suse | утка
 suso |
-susa |
+susa | 100
 suhi | дата
 suhu | махать
 suhe |
@@ -1627,7 +1627,7 @@ sefi | проблема
 sefu |
 sefe | лидер
 sefo |
-sefa |
+sefa | мальчик
 sesi | мочь
 sesu | прочный
 sese | трясти
@@ -1702,7 +1702,7 @@ sapi | плен
 sapu | капитан
 sape |
 sapo | зуб
-sapa |
+sapa | 1000000
 sati | камень
 satu | мех
 sate | берег
@@ -1712,7 +1712,7 @@ saki | оборона
 saku | победить
 sake |
 sako | комедия
-saka |
+saka | форт
 sami | пылать
 samu | бочка
 same | женщина
@@ -1780,7 +1780,7 @@ hifo | танец
 hifa | основа
 hisi | газета
 hisu | яблоко
-hise |
+hise | грозить
 hiso |
 hisa |
 hihi |
@@ -1798,7 +1798,7 @@ hiju |
 hije |
 hijo | нора
 hija | нормальный
-hupi |
+hupi | 7
 hupu | крыса
 hupe | нога
 hupo | линия
@@ -1814,7 +1814,7 @@ huke | рыжий
 huko | штаны
 huka |
 humi | черт
-humu |
+humu | 1000
 hume | сцена
 humo |
 huma |
@@ -1828,7 +1828,7 @@ hufu | репутация
 hufe | вариант
 hufo | стать
 hufa |
-husi |
+husi | освоение
 husu |
 huse |
 huso |
@@ -1885,7 +1885,7 @@ heso | ревность
 hesa |
 hehi | грохот
 hehu |
-hehe |
+hehe | руль
 heho | экран
 heha | чин
 hewi |
@@ -1948,7 +1948,7 @@ hoju | много
 hoje |
 hojo |
 hoja | близкий
-hapi |
+hapi | телефон
 hapu |
 hape | обитать
 hapo | лезвие
@@ -1967,7 +1967,7 @@ hami | спираль
 hamu | уютный
 hame |
 hamo |
-hama |
+hama | здесь
 hani |
 hanu | захват
 hane |
@@ -2018,7 +2018,7 @@ wimu | одеть
 wime | враг
 wimo | связь
 wima | ус
-wini |
+wini | стадо
 winu | профессор
 wine | чердак
 wino |
@@ -2096,7 +2096,7 @@ wuwa | соус
 wuji | красивый
 wuju |
 wuje |
-wujo |
+wujo | молить
 wuja |
 wepi | лежать
 wepu |
@@ -2121,14 +2121,14 @@ wema | ветхий
 weni | жест
 wenu |
 wene |
-weno | три
+weno |
 wena | верх
 wefi | ботинок
 wefu |
 wefe |
 wefo |
 wefa |
-wesi | пять
+wesi |
 wesu | пробка
 wese | весна
 weso | книга
@@ -2138,7 +2138,7 @@ wehu | давить
 wehe |
 weho | голова
 weha |
-wewi |
+wewi | натура
 wewu | сидеть
 wewe | полотенце
 wewo | бумага
@@ -2204,7 +2204,7 @@ wape | лапа
 wapo |
 wapa | напрячься
 wati |
-watu |
+watu | пахнуть
 wate | почка
 wato | держать
 wata | барьер
@@ -2215,7 +2215,7 @@ wako | восторг
 waka | трезвый
 wami | крик
 wamu |
-wame |
+wame | 8
 wamo | чаша
 wama | затылок
 wani | коготь
@@ -2282,7 +2282,7 @@ jisi | насекомое
 jisu | чужой
 jise | общество
 jiso |
-jisa |
+jisa | стандарт
 jihi | качество
 jihu |
 jihe | уровень
@@ -2293,14 +2293,14 @@ jiwu | драма
 jiwe |
 jiwo |
 jiwa | пир
-jiji | сто
+jiji |
 jiju |
 jije | капуста
 jijo | крах
 jija | сын
 jupi |
 jupu | венок
-jupe |
+jupe | 9
 jupo | казнь
 jupa | вопрос
 juti |
@@ -2387,7 +2387,7 @@ jehi | тип
 jehu |
 jehe | профессия
 jeho | кататься
-jeha |
+jeha | магазин
 jewi | абсурд
 jewu | младенец
 jewe | акт
@@ -2455,7 +2455,7 @@ japo |
 japa | ворота
 jati |
 jatu | герой
-jate |
+jate | голубь
 jato | муза
 jata | глаз
 jaki | стан
@@ -2498,53 +2498,3 @@ jaju | цепь
 jaje | рыба
 jajo | статья
 jaja |
-| решить
-| браслет
-|
-|
-| урожай
-| треск
-| идея
-| скамейка
-| крошечный
-| шкура
-|
-|
-| шаг
-| библиотека
-| разлука
-|
-| подвиг
-| рот
-| туфля
-| прогноз
-| мерзкий
-|
-|
-| плевать
-|
-| работать
-| сосуд
-| мозг
-|
-| декабрь
-| параллель
-| почта
-| зенит
-| иллюзия
-| мальчик
-|
-| форт
-| грозить
-| освоение
-| руль
-| телефон
-| стадо
-| молить
-|
-| натура
-| двадцать
-| пахнуть
-| стандарт
-| магазин
-| голубь
